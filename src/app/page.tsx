@@ -126,14 +126,6 @@ export default async function HomePage() {
                     Live Stage Metrics · <strong className="text-[#FAFAFA]">{cms.site_name}</strong>
                   </span>
                 </div>
-                <a
-                  href={`${apiBaseUrl}/website-cms`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-xs font-semibold text-fuchsia-300 hover:text-white transition"
-                >
-                  Edit Copy in Laravel CMS &rarr;
-                </a>
               </div>
 
               <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-white/10">

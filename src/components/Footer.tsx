@@ -1,9 +1,9 @@
 import Link from "next/link";
-import { Mail, Phone, MapPin, Clock, ExternalLink } from "lucide-react";
+import { Mail, Phone, MapPin, Clock } from "lucide-react";
 import { APP_CONFIG, FOOTER_CREDITS } from "@/lib/defaults";
 import type { CmsContent } from "@/lib/types";
 
-export function Footer({ cms, apiBaseUrl }: { cms: CmsContent; apiBaseUrl: string }) {
+export function Footer({ cms }: { cms: CmsContent; apiBaseUrl?: string }) {
   return (
     <footer className="relative bg-[#050507] text-zinc-400 border-t border-white/10 overflow-hidden">
       {/* Subtle bottom aurora glow */}
@@ -22,14 +22,6 @@ export function Footer({ cms, apiBaseUrl }: { cms: CmsContent; apiBaseUrl: strin
           <p className="text-sm text-zinc-400 leading-relaxed">
             {cms.footer_description || cms.tagline}
           </p>
-          <a
-            href={`${apiBaseUrl}/website-cms`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-violet-300 hover:text-fuchsia-300 transition"
-          >
-            Manage Content in Laravel CMS <ExternalLink className="w-3.5 h-3.5" />
-          </a>
         </div>
 
         <div>
@@ -59,7 +51,7 @@ export function Footer({ cms, apiBaseUrl }: { cms: CmsContent; apiBaseUrl: strin
             </li>
             <li>
               <a
-                href={apiBaseUrl}
+                href="https://event.themestacker.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-violet-300 hover:text-fuchsia-300 transition"
